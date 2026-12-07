@@ -1,40 +1,58 @@
-# Carrinho Automoto por cor
+# Carrinho Autônomo por Identificação de Cores
 
-Projeto acadêmico de desenvolvimento de um carrinho automatizado, com o objetivo de aplicar conceitos de programação, lógica computacional, eletrônica e automação.
+Projeto acadêmico de desenvolvimento de um carrinho robótico autônomo, com o objetivo de aplicar conceitos de programação, lógica computacional, eletrônica e automação.
 
-O projeto busca desenvolver um sistema capaz de controlar a movimentação do carrinho de forma automática, utilizando componentes eletrônicos e programação para executar comandos e realizar tarefas.
+O projeto consiste no desenvolvimento de um sistema capaz de controlar automaticamente a movimentação do carrinho sobre uma pista, utilizando sensores e componentes eletrônicos integrados a um Arduino.
+
+Além da movimentação autônoma, o carrinho possui um sistema de identificação de cores por meio de um sensor RGB, responsável por interpretar as cores de um semáforo e executar ações específicas:
+
+- **Verde:** permite que o carrinho continue em movimento.
+- **Amarelo:** realiza uma parada temporária de 5 segundos e depois retoma o movimento.
+- **Vermelho:** interrompe a movimentação do carrinho.
 
 ## Objetivos
-- Aplicar conceitos de automação e eletrônica.
-- Implementar controles de movimentação.
-- Integrar hardware e software.
-- Trabalhar com desenvolvimento colaborativo.
+
+- Aplicar conceitos de programação, eletrônica e automação.
+- Implementar um sistema de movimentação autônoma.
+- Desenvolver a identificação e interpretação de cores.
+- Integrar sensores, motores e microcontroladores.
+- Trabalhar com desenvolvimento e integração de hardware e software.
 
 ## Tecnologias
-- C
-  
-## Componentes
-2 – Motores DC de 6V com rodas;
 
-1 - Roda Boba Rodízio Giratório;
+- Linguagem C
+- Arduino IDE
+- Arduino UNO R3
 
-1 – Placa Arduino UNO R3 com cabo USB; 
+## Componentes eletrônicos
 
-1 – Motor Ponte H L298n para Arduino; 
-2 – Sensores Infravermelho;
+| Quantidade | Componente |
+|---|---|
+| 2 | Motores DC de 6V com rodas |
+| 1 | Roda boba (rodízio giratório) |
+| 1 | Arduino UNO R3 com cabo USB |
+| 1 | Driver Ponte H L298N |
+| 2 | Sensores infravermelhos |
+| 1 | Sensor RGB TCS230 |
+| 1 | Sensor ultrassônico HC-SR04 |
+| 1 | Mini protoboard de 170 pontos |
+| 2 | Clipes para bateria de 11V |
+| 2 | Baterias recarregáveis de 3,7V |
+| Diversos | Jumpers macho-macho, fêmea-fêmea e macho-fêmea |
+| 1 | Conector de bateria para Arduino e Shield |
 
-1 - Sensor RGB TCS230;
+## Funcionamento
 
-1 - Sensor Ultrassônico - HC-SR04
+O carrinho utiliza sensores infravermelhos para auxiliar na navegação pela pista, enquanto o sensor RGB TCS230 identifica as cores do semáforo.
 
-1 – Mini Protoboard 170 Pontos;
+O sensor ultrassônico HC-SR04 permite a detecção de obstáculos, complementando o sistema de automação.
 
-2 – Clip de Bateria 11V, conector de bateria para arduino e Shield; 
+O controle dos motores é realizado pelo driver L298N, recebendo comandos do Arduino UNO R3.
 
-2 – Baterias 3,7V Alcalina recarregáveis;Jumpers Macho-Macho, Fêmea-Fêmea e Macho-Fêmea.
+## Status do Projeto
 
-## Status
-Concluido
+**Concluído**
 
+## Palavras-chave
 
-Palavras Chaves:robôs autônomo, controlador, sensor de cores, Sensor RGB, Sensor inflarvermelho.
+Robótica, Robô Autônomo, Arduino, Automação, Linguagem C, Sensor RGB, TCS230, Sensor Infravermelho, HC-SR04, Controle de Motores, Eletrônica.
